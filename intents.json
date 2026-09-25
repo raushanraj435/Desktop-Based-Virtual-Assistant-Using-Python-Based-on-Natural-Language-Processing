@@ -1,0 +1,292 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "hello jarvis"
+      ],
+      "responses": [
+        "Hello! How can I help you?",
+        "Hi! I'm ready to assist you."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thanks jarvis",
+        "that was helpful"
+      ],
+      "responses": [
+        "You're welcome.",
+        "Happy to help."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "goodbye",
+        "bye",
+        "see you later",
+        "exit",
+        "quit"
+      ],
+      "responses": [
+        "Goodbye!",
+        "See you later."
+      ]
+    },
+    {
+      "tag": "time",
+      "patterns": [
+        "what time is it",
+        "tell me the time",
+        "current time",
+        "time please"
+      ],
+      "responses": [
+        "The current time is {time}."
+      ]
+    },
+    {
+      "tag": "date",
+      "patterns": [
+        "what is today's date",
+        "tell me the date",
+        "today's date",
+        "what date is it"
+      ],
+      "responses": [
+        "Today's date is {date}."
+      ]
+    },
+    {
+      "tag": "day",
+      "patterns": [
+        "what day is today",
+        "which day is it",
+        "tell me today's day"
+      ],
+      "responses": [
+        "Today is {day}."
+      ]
+    },
+    {
+      "tag": "system_condition",
+      "patterns": [
+        "system condition",
+        "check my system",
+        "cpu usage",
+        "battery status",
+        "system status"
+      ],
+      "responses": [
+        "I'll check the system status."
+      ]
+    },
+    {
+      "tag": "open_calculator",
+      "patterns": [
+        "open calculator",
+        "launch calculator",
+        "start calculator",
+        "calculator please"
+      ],
+      "responses": [
+        "Opening Calculator."
+      ]
+    },
+    {
+      "tag": "open_notepad",
+      "patterns": [
+        "open notepad",
+        "launch notepad",
+        "start notepad",
+        "open notes"
+      ],
+      "responses": [
+        "Opening Notepad."
+      ]
+    },
+    {
+      "tag": "open_paint",
+      "patterns": [
+        "open paint",
+        "launch paint",
+        "start paint"
+      ],
+      "responses": [
+        "Opening Paint."
+      ]
+    },
+    {
+      "tag": "close_calculator",
+      "patterns": [
+        "close calculator",
+        "exit calculator",
+        "stop calculator"
+      ],
+      "responses": [
+        "Closing Calculator."
+      ]
+    },
+    {
+      "tag": "close_notepad",
+      "patterns": [
+        "close notepad",
+        "exit notepad",
+        "stop notepad"
+      ],
+      "responses": [
+        "Closing Notepad."
+      ]
+    },
+    {
+      "tag": "close_paint",
+      "patterns": [
+        "close paint",
+        "exit paint",
+        "stop paint"
+      ],
+      "responses": [
+        "Closing Paint."
+      ]
+    },
+    {
+      "tag": "open_google",
+      "patterns": [
+        "open google",
+        "launch google",
+        "go to google"
+      ],
+      "responses": [
+        "Opening Google."
+      ]
+    },
+    {
+      "tag": "open_youtube",
+      "patterns": [
+        "open youtube",
+        "launch youtube",
+        "go to youtube"
+      ],
+      "responses": [
+        "Opening YouTube."
+      ]
+    },
+    {
+      "tag": "open_github",
+      "patterns": [
+        "open github",
+        "launch github",
+        "go to github"
+      ],
+      "responses": [
+        "Opening GitHub."
+      ]
+    },
+    {
+      "tag": "volume_up",
+      "patterns": [
+        "volume up",
+        "increase volume",
+        "make volume louder",
+        "turn volume up"
+      ],
+      "responses": [
+        "Volume increased."
+      ]
+    },
+    {
+      "tag": "volume_down",
+      "patterns": [
+        "volume down",
+        "decrease volume",
+        "make volume lower",
+        "turn volume down"
+      ],
+      "responses": [
+        "Volume decreased."
+      ]
+    },
+    {
+      "tag": "volume_mute",
+      "patterns": [
+        "mute volume",
+        "mute sound",
+        "volume mute",
+        "silence the computer"
+      ],
+      "responses": [
+        "Volume muted."
+      ]
+    },
+    {
+      "tag": "memory_store",
+      "patterns": [
+        "remember my name is",
+        "remember that my",
+        "save this memory",
+        "remember this"
+      ],
+      "responses": [
+        "I'll save that."
+      ]
+    },
+    {
+      "tag": "memory_recall",
+      "patterns": [
+        "what is my name",
+        "what do you remember about me",
+        "recall my memory",
+        "what did I ask you to remember"
+      ],
+      "responses": [
+        "I'll check my memory."
+      ]
+    },
+    {
+      "tag": "search_web",
+      "patterns": [
+        "search the web",
+        "search google",
+        "look up something",
+        "find this on google"
+      ],
+      "responses": [
+        "What should I search for?"
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help",
+        "what can you do",
+        "show commands",
+        "list your features"
+      ],
+      "responses": [
+        "I can control supported desktop apps, open websites, manage simple memories, report system status, and answer basic time and date queries."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "random words",
+        "do something",
+        "I need assistance",
+        "can you help me"
+      ],
+      "responses": [
+        "I can help with supported desktop and web commands. Try saying 'help' for examples."
+      ]
+    }
+  ]
+}
