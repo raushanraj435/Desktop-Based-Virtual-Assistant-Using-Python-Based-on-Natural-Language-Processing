@@ -9,7 +9,18 @@
         "good morning",
         "good afternoon",
         "good evening",
-        "hello jarvis"
+        "hello jarvis",
+        "namaste",
+        "namaste jarvis",
+        "hello bhai",
+        "hi bhai",
+        "kaise ho",
+        "kaise ho bhai",
+        "kya haal hai",
+        "kya hal hai bhai",
+        "suprabhat",
+        "shubh sandhya",
+        "hey jarvis kaise ho"
       ],
       "responses": [
         "Hello! How can I help you?",
@@ -22,7 +33,15 @@
         "thanks",
         "thank you",
         "thanks jarvis",
-        "that was helpful"
+        "that was helpful",
+        "shukriya",
+        "dhanyavaad",
+        "dhanyawad",
+        "bahut shukriya",
+        "thanks bhai",
+        "thank you bhai",
+        "bahut badhiya",
+        "bohot helpful tha"
       ],
       "responses": [
         "You're welcome.",
@@ -36,7 +55,14 @@
         "bye",
         "see you later",
         "exit",
-        "quit"
+        "quit",
+        "alvida",
+        "phir milenge",
+        "chalo bye",
+        "bye bhai",
+        "ab band karo assistant",
+        "good night",
+        "shubh ratri"
       ],
       "responses": [
         "Goodbye!",
@@ -49,7 +75,15 @@
         "what time is it",
         "tell me the time",
         "current time",
-        "time please"
+        "time please",
+        "samay batao",
+        "abhi kitne baje hain",
+        "kitne baje hain",
+        "time kya hua hai",
+        "abhi time kya hai",
+        "bhai time batao",
+        "waqt kya hua hai",
+        "samay kya hua hai"
       ],
       "responses": [
         "The current time is {time}."
@@ -61,7 +95,13 @@
         "what is today's date",
         "tell me the date",
         "today's date",
-        "what date is it"
+        "what date is it",
+        "aaj ki tarikh batao",
+        "aaj kya tarikh hai",
+        "tarikh kya hai",
+        "aaj ki date kya hai",
+        "date batao bhai",
+        "aaj ki date batao"
       ],
       "responses": [
         "Today's date is {date}."
@@ -72,7 +112,13 @@
       "patterns": [
         "what day is today",
         "which day is it",
-        "tell me today's day"
+        "tell me today's day",
+        "aaj kaun sa din hai",
+        "aaj kya din hai",
+        "aaj konsa din hai",
+        "aaj kaunsa vaar hai",
+        "din batao",
+        "aaj ka din batao"
       ],
       "responses": [
         "Today is {day}."
@@ -85,7 +131,14 @@
         "check my system",
         "cpu usage",
         "battery status",
-        "system status"
+        "system status",
+        "system ki condition batao",
+        "battery kitni bachi hai",
+        "battery kitni hai",
+        "computer ki halat batao",
+        "cpu kitna use ho raha hai",
+        "system ka status batao",
+        "laptop ki battery batao"
       ],
       "responses": [
         "I'll check the system status."
@@ -97,7 +150,12 @@
         "open calculator",
         "launch calculator",
         "start calculator",
-        "calculator please"
+        "calculator please",
+        "calculator kholo",
+        "calculator chalao",
+        "calculator khol do",
+        "calculator open karo",
+        "calculator shuru karo"
       ],
       "responses": [
         "Opening Calculator."
@@ -109,7 +167,12 @@
         "open notepad",
         "launch notepad",
         "start notepad",
-        "open notes"
+        "open notes",
+        "notepad kholo",
+        "notepad chalao",
+        "notepad khol do",
+        "notepad open karo",
+        "notepad shuru karo"
       ],
       "responses": [
         "Opening Notepad."
@@ -120,7 +183,11 @@
       "patterns": [
         "open paint",
         "launch paint",
-        "start paint"
+        "start paint",
+        "paint kholo",
+        "paint chalao",
+        "paint khol do",
+        "paint open karo"
       ],
       "responses": [
         "Opening Paint."
@@ -131,7 +198,12 @@
       "patterns": [
         "close calculator",
         "exit calculator",
-        "stop calculator"
+        "stop calculator",
+        "calculator band karo",
+        "calculator band kar do",
+        "calculator close karo",
+        "calculator bandh karo",
+        "calculator hatao"
       ],
       "responses": [
         "Closing Calculator."
@@ -142,7 +214,12 @@
       "patterns": [
         "close notepad",
         "exit notepad",
-        "stop notepad"
+        "stop notepad",
+        "notepad band karo",
+        "notepad band kar do",
+        "notepad close karo",
+        "notepad bandh karo",
+        "notepad hatao"
       ],
       "responses": [
         "Closing Notepad."
@@ -153,7 +230,11 @@
       "patterns": [
         "close paint",
         "exit paint",
-        "stop paint"
+        "stop paint",
+        "paint band karo",
+        "paint band kar do",
+        "paint close karo",
+        "paint bandh karo"
       ],
       "responses": [
         "Closing Paint."
@@ -164,7 +245,12 @@
       "patterns": [
         "open google",
         "launch google",
-        "go to google"
+        "go to google",
+        "google kholo",
+        "google chalao",
+        "google khol do",
+        "google open karo",
+        "google par jao"
       ],
       "responses": [
         "Opening Google."
@@ -175,7 +261,12 @@
       "patterns": [
         "open youtube",
         "launch youtube",
-        "go to youtube"
+        "go to youtube",
+        "youtube kholo",
+        "youtube chalao",
+        "youtube khol do",
+        "youtube open karo",
+        "youtube par jao"
       ],
       "responses": [
         "Opening YouTube."
@@ -186,7 +277,12 @@
       "patterns": [
         "open github",
         "launch github",
-        "go to github"
+        "go to github",
+        "github kholo",
+        "github chalao",
+        "github khol do",
+        "github open karo",
+        "github par jao"
       ],
       "responses": [
         "Opening GitHub."
@@ -198,7 +294,14 @@
         "volume up",
         "increase volume",
         "make volume louder",
-        "turn volume up"
+        "turn volume up",
+        "volume badhao",
+        "awaaz badhao",
+        "awaz badhao",
+        "volume tez karo",
+        "volume zyada karo",
+        "awaaz tez karo",
+        "sound badhao"
       ],
       "responses": [
         "Volume increased."
@@ -210,7 +313,13 @@
         "volume down",
         "decrease volume",
         "make volume lower",
-        "turn volume down"
+        "turn volume down",
+        "volume kam karo",
+        "awaaz kam karo",
+        "awaz kam karo",
+        "volume ghatao",
+        "volume dheema karo",
+        "sound kam karo"
       ],
       "responses": [
         "Volume decreased."
@@ -222,7 +331,13 @@
         "mute volume",
         "mute sound",
         "volume mute",
-        "silence the computer"
+        "silence the computer",
+        "volume mute karo",
+        "awaaz band karo",
+        "awaz band karo",
+        "sound mute karo",
+        "computer ko chup karao",
+        "mute kar do"
       ],
       "responses": [
         "Volume muted."
@@ -234,7 +349,21 @@
         "remember my name is",
         "remember that my",
         "save this memory",
-        "remember this"
+        "remember this",
+        "mera naam raushan hai",
+        "mera naam sanvi hai",
+        "mera naam rahul hai",
+        "mera naam amit hai",
+        "mera naam priya hai",
+        "mera naam deepak hai",
+        "mera naam kavya hai",
+        "mera naam rohan hai",
+        "yaad rakho mera naam arjun hai",
+        "yaad rakho ki mera naam neha hai",
+        "mera naam simran hai yaad rakhna",
+        "yaad rakho mera naam vikas",
+        "ye yaad rakhna",
+        "isse yaad rakho"
       ],
       "responses": [
         "I'll save that."
@@ -246,7 +375,14 @@
         "what is my name",
         "what do you remember about me",
         "recall my memory",
-        "what did I ask you to remember"
+        "what did I ask you to remember",
+        "mera naam kya hai",
+        "mera naam batao",
+        "tumhe mere baare mein kya yaad hai",
+        "mujhe kya yaad dilana tha",
+        "meri yaadein batao",
+        "tumne kya yaad rakha hai",
+        "mujhe mera naam batao"
       ],
       "responses": [
         "I'll check my memory."
@@ -258,7 +394,13 @@
         "search the web",
         "search google",
         "look up something",
-        "find this on google"
+        "find this on google",
+        "google par search karo",
+        "internet par dhundo",
+        "web par search karo",
+        "google mein dhundo",
+        "kuch search karo",
+        "ye google pe dhundo"
       ],
       "responses": [
         "What should I search for?"
@@ -270,7 +412,13 @@
         "help",
         "what can you do",
         "show commands",
-        "list your features"
+        "list your features",
+        "madad karo",
+        "meri madad karo",
+        "tum kya kar sakte ho",
+        "tum kya kya kar sakte ho",
+        "commands batao",
+        "apne features batao"
       ],
       "responses": [
         "I can control supported desktop apps, open websites, manage simple memories, report system status, and answer basic time and date queries."
@@ -282,7 +430,12 @@
         "random words",
         "do something",
         "I need assistance",
-        "can you help me"
+        "can you help me",
+        "kuch karo",
+        "mujhe madad chahiye",
+        "kuch bhi bolo",
+        "kya tum meri madad kar sakte ho",
+        "kuch to karo bhai"
       ],
       "responses": [
         "I can help with supported desktop and web commands. Try saying 'help' for examples."

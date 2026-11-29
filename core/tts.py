@@ -11,7 +11,12 @@ class TTS:
         self.engine.setProperty("rate", max(100, rate - 40))
         self.engine.setProperty("volume", 1.0)
 
-    def speak(self, text: str):
-        print(f"{ASSISTANT_NAME}: {text}")
+    def speak(self, text: str, display: str = None):
+        """
+        Speak `text`. If `display` is given, that is what is printed on
+        screen instead (used for maths: print '25 × 4 = 100', say
+        '25 multiplied by 4 equals 100').
+        """
+        print(f"{ASSISTANT_NAME}: {display if display else text}")
         self.engine.say(text)
         self.engine.runAndWait()
