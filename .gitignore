@@ -15,3 +15,9 @@ models_backup/
 intents_old.json
 .venv/
 __pycache__/
+
+.venv-build/
+build/
+dist/
+Output/
+*.spec
