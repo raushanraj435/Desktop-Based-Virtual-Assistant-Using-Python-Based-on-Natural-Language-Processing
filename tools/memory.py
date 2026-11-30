@@ -1,4 +1,5 @@
 import sqlite3
+from contextlib import contextmanager
 from pathlib import Path
 
 class MemoryStore:
@@ -7,8 +8,19 @@ class MemoryStore:
         self.db_path = db_path
         self._initialize()
 
+    @contextmanager
     def _connect(self):
-        return sqlite3.connect(self.db_path)
+        # sqlite3's own "with" commits but never CLOSES the connection.
+        # Closing it explicitly avoids locked-file problems on Windows/OneDrive.
+        conn = sqlite3.connect(self.db_path)
+        try:
+            yield conn
+            conn.commit()
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            conn.close()
 
     def _initialize(self):
         with self._connect() as conn:

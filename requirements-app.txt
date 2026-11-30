@@ -1,0 +1,10 @@
+# Runtime packages for the packaged app (NO tensorflow, NO scikit-learn)
+numpy
+python-dotenv
+pyttsx3
+SpeechRecognition
+PyAudio
+psutil
+pyautogui
+sympy
+pyinstaller
